@@ -9,6 +9,20 @@
 
 [连接与唤醒](https://github.com/fw867/hypercar/blob/main/docs/SESSION-CONTROL.md) · [连接诊断](https://github.com/fw867/hypercar/blob/main/docs/HANDSHAKE-DIAGNOSTICS.md)
 
+### 宝马已配对但二次上车提示连接失败
+
+若宝马车机提示「连接失败。请检查移动设备上的蓝牙和 WiFi 设置」，先确认手机的蓝牙和 Wi-Fi 均已开启，再按以下步骤让车机重新识别手机。
+
+1. 保持 HyperCar 在后台运行，确认「上车自动连接」已开启且正在监听，或先在首页点「启动连接」。
+2. 在宝马车机打开「移动设备 → 连接新设备」。
+3. 等车机搜到这台手机后，点选手机，让车机重新识别并更新手机身份。
+
+保留手机和车机上的蓝牙配对记录，HyperCar 高级设置中的「清除全部配对身份」也无需操作。[处理说明 #276](https://github.com/fw867/hypercar/issues/276#issuecomment-7550150657)
+
+<img src="https://github.com/user-attachments/assets/0e58dfc2-2bb0-4a59-9b7e-a51e5248f372" width="420" alt="宝马车机提示：连接失败。请检查移动设备上的蓝牙和 WiFi 设置。">
+
+[查看车友发布的原图](https://github.com/fw867/hypercar/issues/276#issuecomment-7548266365)
+
 ## 黑屏、画面小、绿屏与锁屏停帧
 
 1. **显示已连接但一直黑屏**。先分清控制是否就绪、主屏 SETUP 是否成功、画面来源是否输出同步帧、视频 TCP 是否写出。CarWith 检查插件和 `VIDEO START`，系统 CarLife+ 检查手机车联是否正在等待。保留完整日志再重连，便于比较成功和失败轮次。
