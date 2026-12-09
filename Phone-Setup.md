@@ -5,7 +5,7 @@
 | 手机或系统 | 可以从这里开始 | 配置要点 |
 | --- | --- | --- |
 | 小米、Redmi | CarWith 或自绘 UI | 进入手机「设置 → 更多连接 → CarWith → CarLife 连接」，下载安装系统 CarLife+ 插件。回到 HyperCar 选 CarWith |
-| OPPO、一加、realme | 支持时选 Car+，也可以用自绘 UI | HyperCar 能识别可用的 `com.oplus.ocar` 及对应入口时显示 Car+。型号或 ROM 缺少入口时，按实际能力选自绘或系统 CarLife+ |
+| OPPO、一加、realme | 支持时选 Car+，也可以用自绘 UI | HyperCar 能识别可用的 `com.oplus.ocar` 及对应入口时显示 Car+。型号或 ROM 缺少入口时，按实际能力选自绘或系统 CarLife+。OPPO 蓝牙连不上车机时，查看[设备快连排查](Troubleshooting#oppo-手机无法通过蓝牙连接车机) |
 | vivo、iQOO | 系统 CarLife+ 或自绘 UI | 选择 CarLife+ 后可用「打开 Jovi 无线连接页」快捷入口，进入手机车联启动连接。入口不可用时手动进入系统页面 |
 | 荣耀 | 系统 CarLife+ 或自绘 UI | 已识别的荣耀车联可从快捷入口打开。仍需进入车联系统的 CarLife+ 无线连接页面，启动并保持等待 |
 | 华为 | 能安装 Android APK 且满足条件时，可测试自绘 UI。系统提供 CarLife+ 时也可测试该来源 | 先确认设备和系统仍支持 Android 应用及所需服务。使用纯鸿蒙应用生态的系统不能直接运行 Android APK |

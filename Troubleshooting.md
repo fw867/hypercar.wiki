@@ -9,6 +9,12 @@
 
 [连接与唤醒](https://github.com/fw867/hypercar/blob/main/docs/SESSION-CONTROL.md) · [连接诊断](https://github.com/fw867/hypercar/blob/main/docs/HANDSHAKE-DIAGNOSTICS.md)
 
+### OPPO 手机无法通过蓝牙连接车机
+
+如果 OPPO 手机的蓝牙已开启，但车机无法识别手机为 CarPlay 设备，或 HyperCar 一直等不到车机的蓝牙连接，请在手机「设置」中搜索并关闭「设备快连」，然后重新启动 HyperCar 的连接流程。
+
+在已验证的 OPPO ColorOS 个案中，「设备快连」占用了车机连接所需的蓝牙通道。关闭这个开关后，手机在原系统中恢复了正常连接。[相关反馈 #243](https://github.com/fw867/hypercar/issues/243)
+
 ### 宝马已配对但二次上车提示连接失败
 
 若宝马车机提示「连接失败。请检查移动设备上的蓝牙和 WiFi 设置」，先确认手机的蓝牙和 Wi-Fi 均已开启，再按以下步骤让车机重新识别手机。
